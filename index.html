@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MY Logos | Moataz Yasser</title>
+  <style>
+    body{font-family:'Cairo',sans-serif;direction:rtl;text-align:right;margin:0;background:#f5faff;color:#222}
+    header{background:#5dade2;color:white;padding:60px 20px;text-align:center}
+    header h1{margin:0;font-size:36px}
+    header p{margin:10px 0 0;font-size:18px}
+    section{max-width:1000px;margin:40px auto;padding:0 20px}
+    h2{border-right:5px solid #5dade2;padding-right:10px;font-size:26px;margin-bottom:20px}
+    .about{font-size:18px;line-height:1.7}
+    .gallery{display:flex;flex-wrap:wrap;gap:20px;justify-content:center}
+    .gallery img{width:280px;height:280px;object-fit:cover;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,0.1);transition:.3s}
+    .gallery img:hover{transform:scale(1.05)}
+    .contact{text-align:center;margin-top:40px}
+    .btn{display:inline-block;background:#5dade2;color:white;padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:bold;transition:.3s}
+    .btn:hover{background:#3498db}
+    footer{text-align:center;padding:20px;color:#666;margin-top:40px;border-top:1px solid #ddd}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>MY Logos</h1>
+    <p>بواسطة Moataz Yasser — مصمم شعارات وهويات بصرية</p>
+  </header>
+
+  <section id="about">
+    <h2>نبذة عني</h2>
+    <p class="about">
+      أنا <strong>Moataz Yasser</strong>، مصمم جرافيك متخصص في تصميم الشعارات والهويات البصرية. أعمل على تحويل أفكار العملاء إلى هويات احترافية تعبر عن علاماتهم التجارية بشكل مميز وجذاب.
+    </p>
+  </section>
+
+  <section id="works">
+    <h2>أعمالي</h2>
+    <div class="gallery">
+      <img src="images/logo1.jpg" alt="تصميم شعار 1">
+      <img src="images/logo2.jpg" alt="تصميم شعار 2">
+      <img src="images/logo3.jpg" alt="تصميم شعار 3">
+      <img src="images/logo4.jpg" alt="تصميم شعار 4">
+      <img src="images/logo5.jpg" alt="تصميم شعار 5">
+    </div>
+    <div class="contact" style="margin-top:25px">
+      <a class="btn" href="https://www.behance.net/moatazmostafa3/editor" target="_blank">عرض المزيد على Behance</a>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>تواصل معي</h2>
+    <div class="contact">
+      <a class="btn" href="https://wa.me/201145807589" target="_blank">تواصل على واتساب</a>
+    </div>
+  </section>
+
+  <footer>
+    © <span id="year"></span> Moataz Yasser | جميع الحقوق محفوظة
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent=new Date().getFullYear()
+  </script>
+</body>
+</html>
